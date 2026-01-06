@@ -25,3 +25,4 @@ public class StudentsController : ControllerBase // Inherits from ControllerBase
         return Ok(request.Number1 + request.Number2); // Return 200 OK with the sum of the two numbers
     }
 }
+
