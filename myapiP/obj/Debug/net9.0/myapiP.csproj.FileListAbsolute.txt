@@ -388,3 +388,4 @@ C:\Users\hairt\Documents\School Lectures\LVL2\LucasGEndpoint-Add2Numbers\myapiP\
 C:\Users\hairt\Documents\School Lectures\LVL2\LucasGEndpoint-Add2Numbers\myapiP\obj\Debug\net9.0\myapiP.pdb
 C:\Users\hairt\Documents\School Lectures\LVL2\LucasGEndpoint-Add2Numbers\myapiP\obj\Debug\net9.0\myapiP.genruntimeconfig.cache
 C:\Users\hairt\Documents\School Lectures\LVL2\LucasGEndpoint-Add2Numbers\myapiP\obj\Debug\net9.0\ref\myapiP.dll
+C:\Users\hairt\Documents\School Lectures\LVL2\LucasGEndpoint-Add2Numbers\myapiP\obj\Debug\net9.0\myapiP.sourcelink.json
